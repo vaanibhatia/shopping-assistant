@@ -1,0 +1,7 @@
+rules:
+  - id: detect-hardcoded-google-api-key
+    pattern-regex: 'AIzaSy[A-Za-z0-9_\-]*'
+    message: "Security Warning: A hardcoded Google API key was detected. Do not commit API keys or credentials directly in source files. Use environment variables or a secrets manager."
+    languages:
+      - python
+    severity: ERROR
